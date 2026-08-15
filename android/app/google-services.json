@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1038439641750",
+    "project_id": "takemytrash",
+    "storage_bucket": "takemytrash.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1038439641750:android:55b3aefdb8b805251848b7",
+        "android_client_info": {
+          "package_name": "com.example.take_my_trash"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVqAGTXYxs6XIc86pqxPzXm1jCONpIXCU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
